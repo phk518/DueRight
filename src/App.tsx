@@ -7,14 +7,8 @@ import { DashboardPage } from "./pages/DashboardPage";
 import { ImportPage } from "./pages/ImportPage";
 import { InvoiceDetailPage } from "./pages/InvoiceDetailPage";
 import { InvoicesPage } from "./pages/InvoicesPage";
+import { RoiPage } from "./pages/RoiPage";
 import { SettingsPage } from "./pages/SettingsPage";
-
-const PageStub: React.FC<{ title: string }> = ({ title }) => (
-  <div className="bg-white border border-slate-200 rounded-lg p-6">
-    <h1 className="text-lg font-semibold text-slate-900">{title}</h1>
-    <p className="text-sm text-slate-600 mt-1">Module loading in upcoming turn.</p>
-  </div>
-);
 
 export const App: React.FC = () => {
   return (
@@ -27,7 +21,7 @@ export const App: React.FC = () => {
             <Route path="/invoices" element={<InvoicesPage />} />
             <Route path="/invoices/:invoiceId" element={<InvoiceDetailPage />} />
             <Route path="/import" element={<ImportPage />} />
-            <Route path="/roi" element={<PageStub title="ROI Calculator" />} />
+            <Route path="/roi" element={<RoiPage />} />
             <Route path="/settings" element={<SettingsPage />} />
           </Route>
           <Route path="*" element={<Navigate to="/" replace />} />
