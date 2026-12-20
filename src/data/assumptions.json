@@ -1,0 +1,10 @@
+{
+  "taxAdvisoryBuyerTypes": ["Company", "LLP"],
+  "wcRateBankCcPct": 11.5,
+  "wcRateBlendedPct": 15.0,
+  "roiDsoScenariosDays": [5, 10, 15],
+  "planPriceInrMonth": 799,
+  "roiDefaults": { "revenueInr": 80000000, "b2bCreditShare": 0.85, "baselineDsoDays": 60 },
+  "dsoWindowDays": 90,
+  "fallbackMedianInvoiceInr": 75000
+}
